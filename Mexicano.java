@@ -1,8 +1,12 @@
 
 /**
  *
- * @author P5E003-O
+ * @author Nombres: Andres Jimenez, Dylan Loyo, Joaquin Molina, Leonel Herrera
+ *         Fecha: 16/11/2026
+ *         Profesor: Pablo Saa
+ *         Taller 03: Tunning Videojuego
  */
+
 public class Mexicano extends Personaje{
 
     public Mexicano(String nombre) {
@@ -21,18 +25,18 @@ public class Mexicano extends Personaje{
     //Implementación Interfaces de texto heredadas del abstract Personajes
     @Override
     public void textoAtaque(){
-        System.out.println(getNombre()+" lanza tacos picantes");
+        System.out.println(getNombre()+" lanza tacos picantes.");
     }
     
     @Override
     public void textoAtaqueEspecial(){
         System.out.println(getNombre()+" invoca a chespirito y cantinflas para un "
-                + "golpe de compañerismo");
+                + "golpe de compañerismo.");
     }
     
     @Override
     public void textoDefensa(){
-        System.out.println(getNombre()+" se esconde en su embajada");
+        System.out.println(getNombre()+" se esconde en su embajada.");
     }
 }
 

@@ -2,7 +2,10 @@
 
 /**
  *
- * @author P5E003-O
+ * @author Nombres: Andres Jimenez, Dylan Loyo, Joaquin Molina, Leonel Herrera
+ *         Fecha: 16/11/2026
+ *         Profesor: Pablo Saa
+ *         Taller 03: Tunning Videojuego
  */
 public abstract class Personaje implements Ataque, AtaqueEspecial, Defensa{
     //Atributos de todos los personajes

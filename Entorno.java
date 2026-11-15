@@ -1,25 +1,26 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 
 /**
  *
- * @author Leonel Herrera
+ * @author Nombres: Andres Jimenez, Dylan Loyo, Joaquin Molina, Leonel Herrera
+ *         Fecha: 16/11/2026
+ *         Profesor: Pablo Saa
+ *         Taller 03: Tunning Videojuego
  */
-public abstract class Entorno {
+
+public abstract class Entorno implements Armas{
     protected String nombre;
     protected String descripcion; //(Solo que describa elementos especiales)
-    protected int id; //identificador para los tipos de luchadores (Fuego: 1, Hielo : 2, naturaleza; 3, electricidad: 4)
+    protected int id; //identificador para los tipos de luchadores (Peru: 1, Mexico: 2, Ecuador: 3, Estados Unidos: 4)
     protected boolean armas;
     protected int danioEntorno;
+    protected int danioArmas;
 
-    public Entorno(String nombre, String descripcion, int id, int danioEntorno) {
+    public Entorno(String nombre, String descripcion, int id, int danioEntorno, boolean armas) {
         this.nombre = nombre;
         this.descripcion = descripcion;
         this.danioEntorno = danioEntorno;
         this.id = id;
-        this.armas = false;
+        this.armas = armas;
     }
 
     public void setArmas(boolean armas) {
@@ -30,10 +31,6 @@ public abstract class Entorno {
         return armas;
     } //Para obtener y verificar si tiene armas el entorno
 
-    public String getNombre() {
-        return nombre;
-    } //Obtener el nombre del entorno
-
     public int getId() {
         return id;
     } //Obtener el identificador del entorno
@@ -43,5 +40,12 @@ public abstract class Entorno {
     public int getDanioEntorno() {
         return danioEntorno;
     }
+    
+    public int getDanioArmas(){
+        return danioArmas;
+    }
+    
+    @Override
+    public abstract void textoArma(Personaje p);
     
 }

@@ -1,21 +1,26 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 
 /**
  *
- * @author P5E003-O
+ * @author Nombres: Andres Jimenez, Dylan Loyo, Joaquin Molina, Leonel Herrera
+ *         Fecha: 16/11/2026
+ *         Profesor: Pablo Saa
+ *         Taller 03: Tunning Videojuego
  */
 public class Ecuador extends Entorno {
-
+    Personaje p1;
+    
     public Ecuador() {
-        super("Bosque Salvaje", "Solo los animales sobreviven" , 3, 5);
+        super("Ecuador", "En la tierra donde solo los arrechos sobreviven...", 3, 5, true);
     }
 
     @Override
     public void Descripcion() {
-       System.out.print(this.descripcion + ", debes ser una bestia");
+        System.out.print(this.descripcion + "\n");
     }
     
+    @Override
+    public void textoArma(Personaje p1) {
+        System.out.println(p1.getNombre() + " toma una hortiga y provoca un ardor intenso en el contrincante.");
+    }
+
 }

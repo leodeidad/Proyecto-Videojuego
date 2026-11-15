@@ -1,20 +1,25 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 
 /**
  *
- * @author P5E003-O
+ * @author Nombres: Andres Jimenez, Dylan Loyo, Joaquin Molina, Leonel Herrera
+ *         Fecha: 16/11/2026
+ *         Profesor: Pablo Saa
+ *         Taller 03: Tunning Videojuego
  */
 public class Peru extends Entorno {
-    //HogarDeLava  Esta orientada a Personajes de Tipo fuego
+
+    //Peru  Esta orientada a Personajes peruanos
     public Peru() {
-        super("Hogar de Lava", "Un lugar muy caliente lleno de magma.", 1,5);
+        super("Peru", "En un lugar desertico  y lleno de polvo...", 1, 5, true);
+    }
+
+    @Override
+    public void Descripcion() {
+        System.out.print(this.descripcion + "\n");
     }
     
     @Override
-    public void Descripcion() {
-        System.out.print(this.descripcion + ", espero que te guste el calor");
+    public void textoArma(Personaje p1) {
+        System.out.println(p1.getNombre() + " lanza arena en los ojos del contricante y asesta un golpe fulminante.");
     }
 }
